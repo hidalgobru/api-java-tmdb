@@ -1,0 +1,8 @@
+# Java compiled output
+/out/
+
+# IntelliJ IDEA
+.idea/
+
+# IntelliJ Module file
+*.iml
